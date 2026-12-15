@@ -1,0 +1,96 @@
+{
+  "contentrating": "Everyone",
+  "description": "Windows 7 Wallpaper Peel — Verity (Interactive 100% GPU WebGL2 Live Wallpaper, 60–240 FPS) by @larpmde.\n\nMove your mouse into the curled top-right corner and sweep down-left to physically peel back your Windows 7 (or any Custom!) wallpaper like paper. Behind Layer 0 hides a 3D red scrolling code abyss, 16 pairs of cursor-tracking eyes, and Verity condensing straight out of monospace ASCII characters.\n\nHold it open too long and the wallpaper starts fighting back — until dark red-ASCII tendrils lash out and slam the desktop shut!\n\n• Pick ANY Custom Wallpaper image directly in settings (or leave empty for classic Windows 7 Harmony)\n• Works effortlessly on Windows desktop via Magnetic Hover Peel (or Hold LMB Drag mode)\n• Auto-Slam OR Free Explore mode\n• Optional SFX + Custom Audio slot\n\nTelegram & open-source tools (BLACKWALL): https://t.me/larpmde\nGitHub: https://github.com/Deathmetal-1",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.05 0.42 0.78"
+      },
+      "custom_bg_image": {
+        "order": 1,
+        "text": "Custom Wallpaper / Своя картинка обоев (пусто = Windows 7)",
+        "type": "file",
+        "value": ""
+      },
+      "interaction_mode": {
+        "order": 2,
+        "text": "Controls / Управление отгибанием",
+        "type": "combo",
+        "value": "hover",
+        "options": [
+          { "label": "Magnetic Hover Peel (Навести в правый верхний угол и потянуть)", "value": "hover" },
+          { "label": "Hold LMB & Drag (Зажать ЛКМ и тянуть угол)", "value": "drag" }
+        ]
+      },
+      "verity_mode": {
+        "order": 3,
+        "text": "Entity / Сущность за обоями",
+        "type": "combo",
+        "value": "verity_smiley",
+        "options": [
+          { "label": "ASCII Verity Smiley + Eyes (Смайл Верити + глаза)", "value": "verity_smiley" },
+          { "label": "Eyes & Red Code Only (Только глаза и код)", "value": "eyes_only" }
+        ]
+      },
+      "auto_slam": {
+        "order": 4,
+        "text": "Auto-Slam Tentacles / Щупальца сами захлопывают обои",
+        "type": "bool",
+        "value": true
+      },
+      "slam_delay": {
+        "order": 5,
+        "text": "Slam Timer / Задержка до захлопывания (сек)",
+        "type": "slider",
+        "min": 2,
+        "max": 10,
+        "value": 4,
+        "editable": true
+      },
+      "crt_subtle": {
+        "order": 6,
+        "text": "Retro LCD Vibe / Лёгкий эффект старого монитора",
+        "type": "bool",
+        "value": false
+      },
+      "sound_enabled": {
+        "order": 7,
+        "text": "Sound Effects / Звуки бумаги и удара",
+        "type": "bool",
+        "value": false
+      },
+      "sound_volume": {
+        "order": 8,
+        "text": "Volume / Громкость (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "value": 55,
+        "editable": true
+      },
+      "custom_verity_audio": {
+        "order": 9,
+        "text": "Custom Verity Track (.mp3/.wav) / Свой трек при появлении Верити",
+        "type": "file",
+        "value": ""
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": [
+    "Abstract",
+    "Sci-Fi",
+    "Technology",
+    "Horror",
+    "Retro",
+    "Interactive"
+  ],
+  "title": "Windows 7 Wallpaper Peel — Verity (Interactive GPU) by @larpmde",
+  "type": "web",
+  "version": 1,
+  "visibility": "public"
+}
